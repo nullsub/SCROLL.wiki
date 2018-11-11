@@ -1,0 +1,16 @@
+Problem?
+        Dynamische Dispatch Scroll kann SCROLL ausbremsen, da Cache des Rollengraphen bei Änderungen verworfen wird.
+
+Ziele?
+        Verbesserung der Performance von dynamischen Dispatch in Scroll.
+
+Lösung/Erfolgskriterien
+        Verwendung von jastAdd für SCROLL Rollengraph
+        JastAdd Rollengraph Cache wird inkrementell aktualisiert
+                 muss bei Änderungen nicht komplett neu erstellt werden
+        Benchmarking von Scroll mit dynamischen Dispatch
+
+Meilensteine
+        Integration von jastAdd in SCROll, Umstellung auf gradle
+        Benchmark für dynamischen Dispatch entwickeln
+        JastAdd für caching nutzen
