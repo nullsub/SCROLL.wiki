@@ -1,16 +1,21 @@
 Problem?
-        Dynamische Dispatch Scroll kann SCROLL ausbremsen, da Cache des Rollengraphen bei Änderungen verworfen wird.
+        Caching ist komplex. Der Cache muss bei jeder Änderung der Rollenstruktur invalidiert werden.
+        Vorberechnen einer fixen Dispatchtabelle ist nicht möglich, da die Rollen zur Laufzeit variieren.
 
 Ziele?
-        Verbesserung der Performance von dynamischen Dispatch in Scroll.
+        Entwicklung eines Beispiels zum Untersuchen der Performance des dynamischen Dispatches.
+        Erweiterung des Dispatch Caching mit jastAdd.
+        Unterstützung von intermediate Operationen auf jastadd-Graph, sodass bei Änderungen der Graph nicht  komplett invalidiert werden muss.
 
 Lösung/Erfolgskriterien
         Verwendung von jastAdd für SCROLL Rollengraph
         JastAdd Rollengraph Cache wird inkrementell aktualisiert
-                 muss bei Änderungen nicht komplett neu erstellt werden
-        Benchmarking von Scroll mit dynamischen Dispatch
+                 muss bei Änderungen nicht komplett neu erstellt werden.
+        Benchmarking von SCROLL mit dynamischen Dispatch
+        Literatur: Alternativen zum Dispatch, welche anderen Ansätze gibt es?
+                 --> Welche anderen Ansätze gibt es für Rollen?
 
 Meilensteine
-        Integration von jastAdd in SCROll, Umstellung auf gradle
+        Integration von jastAdd in SCROll, Umstellung auf Gradle
         Benchmark für dynamischen Dispatch entwickeln
-        JastAdd für caching nutzen
+        JastAdd für Caching nutzen.
