@@ -1,21 +1,21 @@
 Problem?
-        Caching ist komplex. Der Cache muss bei jeder Änderung der Rollenstruktur invalidiert werden.
-        Vorberechnen einer fixen Dispatchtabelle ist nicht möglich, da die Rollen zur Laufzeit variieren.
+ Caching ist komplex. Der Cache muss bei jeder Änderung der Rollenstruktur invalidiert werden.
+ Vorberechnen einer fixen Dispatchtabelle ist nicht möglich, da die Rollen zur Laufzeit variieren.
 
-Ziele?
-        Entwicklung eines Beispiels zum Untersuchen der Performance des dynamischen Dispatches.
-        Erweiterung des Dispatch Caching mit jastAdd.
-        Unterstützung von intermediate Operationen auf jastadd-Graph, sodass bei Änderungen der Graph nicht  komplett invalidiert werden muss.
+Ziele? 
+ Entwicklung eines Beispiels zum Untersuchen der Performance des dynamischen Dispatches.
+ Erweiterung des Dispatch Caching mit jastAdd.
+ Unterstützung von intermediate Operationen, sodass bei Änderungen der Graph nicht invalidiert werden muss.
 
 Lösung/Erfolgskriterien
-        Verwendung von jastAdd für SCROLL Rollengraph
-        JastAdd Rollengraph Cache wird inkrementell aktualisiert
-                 muss bei Änderungen nicht komplett neu erstellt werden.
-        Benchmarking von SCROLL mit dynamischen Dispatch
-        Literatur: Alternativen zum Dispatch, welche anderen Ansätze gibt es?
-                 --> Welche anderen Ansätze gibt es für Rollen?
+ Verwendung von jastAdd für SCROLL Rollengraph
+ JastAdd Rollengraph Cache wird inkrementell aktualisiert
+    muss bei Änderungen nicht komplett neu erstellt werden.
+ Benchmarking von SCROLL mit dynamischen Dispatch
+ Literatur: Alternativen zum Dispatch, welche anderen Ansätze gibt es?
+    --> Welche anderen Ansätze gibt es für Rollen?
 
 Meilensteine
-        Integration von jastAdd in SCROll, Umstellung auf Gradle
-        Benchmark für dynamischen Dispatch entwickeln
-        JastAdd für Caching nutzen.
+ Integration von jastAdd in SCROll, Umstellung auf Gradle
+ Benchmark für dynamischen Dispatch entwickeln
+ JastAdd für Caching nutzen.
