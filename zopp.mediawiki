@@ -10,7 +10,7 @@ Ziele?
 Lösung/Erfolgskriterien
  Verwendung von jastAdd für SCROLL Rollengraph
  JastAdd Rollengraph Cache wird inkrementell aktualisiert
-    muss bei Änderungen nicht komplett neu erstellt werden.
+    --> muss bei Änderungen nicht komplett neu erstellt werden.
  Benchmarking von SCROLL mit dynamischen Dispatch
  Literatur: Alternativen zum Dispatch, welche anderen Ansätze gibt es?
     --> Welche anderen Ansätze gibt es für Rollen?
