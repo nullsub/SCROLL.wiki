@@ -4,9 +4,9 @@ Problem?
      --> Vorberechnen einer fixen Dispatchtabelle ist nicht möglich.
 
 Ziele? 
- Entwicklung eines Beispiels zum Untersuchen der Performance des dynamischen Dispatches.
+ Beispiels bauen zum Untersuchen der Performance des dynamischen Dispatches.
  Erweiterung des Dispatch Caching mit jastAdd.
- Unterstützung von intermediate Operationen, sodass bei Änderungen der Graph nicht invalidiert werden muss.
+ Intermediate Operationen nutzen, sodass bei Änderungen der Graph nicht invalidiert werden muss.
 
 Lösung/Erfolgskriterien
  Verwendung von jastAdd für SCROLL Rollengraph
