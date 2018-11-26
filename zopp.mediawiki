@@ -1,10 +1,10 @@
 Problem?
  Der Cache muss bei jeder Änderung der Rollenstruktur invalidiert werden.
  SCROLL Rollen sind zur Laufzeit dynamisch
-     --> Vorberechnen einer fixen Dispatchtabelle ist nicht möglich.
+     --> Vorberechnen einer fixen Dispatchtabelle ist nicht möglich. 
 
 Ziele? 
- Beispiels bauen zum Untersuchen der Performance des dynamischen Dispatches.
+ Beispiel bauen zum Untersuchen der Performance des dynamischen Dispatches.
  Erweiterung des Dispatch Caching mit jastAdd.
  Intermediate Operationen nutzen, sodass bei Änderungen der Graph nicht invalidiert werden muss.
 
