@@ -1,20 +1,23 @@
 Problem?
  Der Cache muss bei jeder Änderung der Rollenstruktur invalidiert werden.
  SCROLL Rollen sind zur Laufzeit dynamisch
-     --> Vorberechnen einer fixen Dispatchtabelle ist nicht möglich. 
 
 Ziele? 
- Beispiel bauen zum Untersuchen der Performance des dynamischen Dispatches.
- Erweiterung des Dispatch Caching mit jastAdd.
- Intermediate Operationen nutzen, sodass bei Änderungen der Graph nicht invalidiert werden muss.
+ Implementieren des Dispatches mit jastAdd.
+ jastAdd Attribute nutzen, sodass Änderungen direkt auf dem Graph ausgeführt werden können.
 
 Lösung/Erfolgskriterien
- Verwendung von jastAdd für SCROLL Rollengraph
- JastAdd Rollengraph Cache wird inkrementell aktualisiert
-    --> muss bei Änderungen nicht komplett neu erstellt werden.
- Benchmarking von SCROLL mit dynamischen Dispatch
+ Funktionale Kriterien
+   Beispiel bauen zum Untersuchen der Performance des dynamischen Dispatches.
+   Verwendung von jastAdd für SCROLL Rollengraph
+   JastAdd Rollengraph Cache wird inkrementell aktualisiert
+     --> muss bei Änderungen nicht komplett neu erstellt werden.
+ Empirische Kriterien
+   Benchmarking von SCROLL mit dynamischen Dispatch
  Literatur: Alternativen zum Dispatch, welche anderen Ansätze gibt es?
-    --> Welche anderen Ansätze gibt es für Rollen?
+    --> Welche anderen Ansätze gibt es für Rollen? 
+    --> Siehe dazu: Reactive Programming, Auswertung von Statements
+    --> eager vs lazy evaluation
 
 Meilensteine
  Integration von jastAdd in SCROll, Umstellung auf Gradle
